@@ -1,6 +1,6 @@
 {
   "schema_version": "cache-v3",
-  "generated_at": "2026-12-15T09:56:45.714345+00:00",
+  "generated_at": "2026-12-16T05:49:33.962083+00:00",
   "refresh_interval": "12h",
   "source": "https://palworldtcg.gg/api/v1",
   "endpoints": [
@@ -14,6 +14,6 @@
   "changed": {
     "cards": 390,
     "sets": 10,
-    "decks": 4209
+    "decks": 4212
   }
 }
